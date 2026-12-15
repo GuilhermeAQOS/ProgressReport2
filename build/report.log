@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.21)  14 DEC 2026 17:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.21)  15 DEC 2026 11:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -215,9 +215,9 @@ Here is how much of TeX's memory you used:
 cbx1200.600pk> </home/guiaqos/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/e
 c/ecrm1200.600pk> </home/guiaqos/.texlive2023/texmf-var/fonts/pk/ljfour/jknappe
 n/ec/ecbx1728.600pk>
-Output written on build/report.pdf (2 pages, 61842 bytes).
+Output written on build/report.pdf (2 pages, 60065 bytes).
 PDF statistics:
- 227 PDF objects out of 1000 (max. 8388607)
+ 221 PDF objects out of 1000 (max. 8388607)
  30 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
