@@ -1,2 +1,83 @@
 \section{Cerebellar-Inspired Supervised Learning}
-\cite{boven2023}, \cite{pemberton2024}, \cite{raymond2018}
+
+% SL is one of the main computational principles associated with cerebellar function. 
+% Neural circuits adapt their responses based on instructive signals that 
+% provide information about the difference between expected and actual outcomes. 
+% In the cerebellum, CF inputs to Purkinje cells (PCs) have traditionally been
+% considered an important source of these signals, guiding synaptic plasticity
+% and allowing cerebellar circuits to modify their responses through experience.
+% This section first discusses the biological mechanisms underlying this
+% learning process and then examines computational architectures inspired by
+% cerebellar feedback.
+
+\subsection{Biological Mechanisms of Supervised Learning}
+
+\cite{raymond2018} describes several computational principles through which cerebellar circuits can implement SL. 
+These include the preprocessing and expansion of input representations, 
+recurrent circuit organization, instructive signals conveyed by CFs, and 
+synaptic plasticity operating over multiple timescales. 
+In particular, MF inputs are processed by GCs and transmitted through PFs to PCs, providing 
+a rich representation of the information entering the cerebellum. 
+CF inputs, originating in the inferior olive (IO), influence plasticity at these connections and 
+consequently contribute to the adaptation of cerebellar responses. 
+This organization provides a biological basis for learning associations between incoming information
+and appropriate behavioral outputs.
+
+An important aspect of this framework concerns the information conveyed by
+CF signals. Classical cerebellar theories often describe these
+signals as instructive error events that guide changes in PF synapses. 
+However, \cite{zang2019} discuss evidence suggesting that CF signals can 
+convey graded rather than purely binary error information. 
+The interaction between CF activity, additional synaptic inputs and the firing state of PCs can
+produce calcium signals that vary in amplitude and spatial extent. 
+These variations may influence both the magnitude and direction of synaptic plasticity, 
+suggesting that cerebellar learning can be more flexible than models based on a simple binary teaching signal.
+
+Experimental evidence for the instructive role of CFs
+ was
+provided in \cite{silva2024}, that investigated their contribution to
+associative learning using delay eyeblink conditioning in mice. 
+Through cell-type-specific optogenetic manipulations, the authors demonstrated that
+CF activity can drive learning and that even subtle reductions in CF signalling can 
+prevent learning in response to natural sensory stimuli. 
+Their findings support an essential role for CFs and the associated PC complex spikes (CSs) in 
+providing instructive signals during this form of associative cerebellar learning.
+
+The relationship between CF signals and PF activity has also been investigated \textit{in vivo} \cite{lin2026}. 
+Temporal pattern of PF activity was investigated to see if it influences synaptic plasticity in the cerebellum. 
+Using two-photon imaging in awake mice, they found that coincident PF and CF stimulation did not readily induce plasticity. 
+Instead, long-term depression (LTD) was reliably observed when prolonged PF activity preceded a CF burst. 
+These findings suggest that the history and timing of incoming PF activity can influence how CF signals guide
+plasticity, adding further complexity to classical models of cerebellar learning.
+
+Together, these studies highlight the importance of CF instructive signals, 
+PF representations and their temporal interaction in cerebellar SL. 
+They also suggest that effective computational models should consider not only the presence of
+an error signal, but potentially its magnitude, timing and relationship with the activity of the network.
+
+\subsection{Cerebellar-Inspired Computational Architectures}
+
+Beyond investigating the biological mechanisms of cerebellar learning, computational studies
+have explored how cerebellar feedback can improve learning in connected neural networks \cite{boven2023, pemberton2024}. 
+Boven et al. (2023) proposed a cerebro-cerebellar network in which 
+the cerebellum facilitates cortical learning through feedback decoupling. 
+Their work investigates how cerebellar predictions can support learning in cortical networks when
+behavioural feedback is sparse or delayed. 
+This provides a computational example of how cerebellar processing can complement cortical learning by
+making useful predictive feedback available to the network.
+
+Also on this line of investigation, Pemberton et al. (2024) introduced a computational model 
+in which a cerebellar network learns to provide task-outcome predictions that influence 
+cortical recurrent neural network (RNN) dynamics. 
+Their results show that cerebellar feedback can support rapid task acquisition and switching, 
+even when cortical plasticity is limited.
+The authors also investigate how task-specific information initially learned by 
+the cerebellum may gradually be consolidated into cortical networks. 
+This work illustrates how cerebellar-inspired feedback can contribute to 
+learning and behavioural adaptation at the network level.
+
+These computational studies demonstrate how cerebellar mechanisms can be incorporated into 
+neural architectures to facilitate learning through predictive feedback. 
+While they provide important foundations for cerebellar-inspired modelling, 
+they also motivate further investigation of how such feedback mechanisms can be 
+applied to continuous motor-control tasks and combined with other learning models, such as RL.
